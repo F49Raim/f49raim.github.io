@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="F49Raim - Découvrez 49WAV, un logiciel de création et de montage audio simple et intuitif.">
+  <meta name="description" content="F49Raim - 49WAV, logiciel de création et de montage audio pour Windows.">
   <title>F49Raim - Créations numériques</title>
 
   <style>
@@ -85,35 +85,40 @@
       font-size: 13px;
     }
 
+    .software-shot {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin: 24px 0;
+      border: 1px solid #343943;
+      border-radius: 9px;
+      box-shadow: 0 10px 28px #0008;
+    }
+
+    .software h3 {
+      color: #e1e5ec;
+      font-size: 18px;
+      margin: 28px 0 8px;
+    }
+
     .software p {
       color: #c1c5ce;
-      margin: 22px 0;
+      margin: 12px 0;
     }
 
-    .features {
-      color: #aeb5c0;
-      padding-left: 20px;
-      margin-bottom: 30px;
+    .guide-list {
+      color: #c1c5ce;
+      padding-left: 22px;
+      margin: 8px 0 20px;
     }
 
-    .download {
-      display: inline-block;
-      padding: 13px 28px;
-      border-radius: 7px;
-      background: #aeb8c7;
-      color: #101318;
-      font-weight: bold;
-      text-decoration: none;
-      transition: 0.2s;
-    }
-
-    .download:hover {
-      background: #ffffff;
-      transform: translateY(-2px);
+    .guide-list li {
+      margin-bottom: 7px;
     }
 
     .coming-soon {
       display: inline-block;
+      margin-top: 25px;
       padding: 12px 24px;
       border: 1px solid #59616e;
       border-radius: 7px;
@@ -160,7 +165,6 @@
   </header>
 
   <main>
-
     <section class="intro">
       <h1>Bienvenue dans mon univers.</h1>
       <p>
@@ -172,23 +176,62 @@
     <section class="software">
       <h2>49WAV</h2>
       <div class="version">Logiciel de création et de montage audio pour Windows</div>
+
       <img
+        class="software-shot"
         src="49WAV.png"
         alt="Capture d'écran du logiciel 49WAV"
-        style="display:block;width:100%;height:auto;margin:24px 0;border:1px solid #343943;border-radius:9px;box-shadow:0 10px 28px #0008;"
       >
+
+      <h3>Comment ça fonctionne ?</h3>
+
       <p>
-        49WAV est un outil conçu pour créer, assembler et organiser
-        simplement des compositions audio.
-        Une interface visuelle et intuitive pour laisser toute la place
-        à la créativité.
+        49WAV propose deux modes de création complémentaires :
+        <strong>Montage</strong> et <strong>Clavier</strong>.
       </p>
 
-      <ul class="features">
-        <li>Création musicale au clavier</li>
-        <li>Montage audio sur une ligne de temps</li>
-        <li>Organisation visuelle des pistes</li>
-        <li>Export de vos créations audio</li>
+      <h3>1. Préparer ses sons</h3>
+      <p>
+        Attribuez un son à chaque ligne (A à Z).
+        Chaque ligne possède son propre réglage de volume.
+      </p>
+
+      <h3>2. Créer en mode Montage</h3>
+      <p>
+        Double-cliquez sur la timeline, sur la ligne souhaitée,
+        pour y placer le son correspondant.
+        Vous pouvez ensuite déplacer et organiser vos sons directement sur la grille.
+      </p>
+
+      <h3>3. Créer en mode Clavier</h3>
+      <p>
+        Appuyez sur <strong>REC</strong>, puis utilisez les touches
+        du clavier correspondant aux sons que vous souhaitez déclencher.
+        Votre séquence est enregistrée sous forme de partition.
+      </p>
+
+      <h3>4. Passer d'un mode à l'autre</h3>
+      <p>
+        Sélectionnez les éléments souhaités, puis utilisez
+        <strong>Copier / Coller</strong> pour transférer votre création
+        du mode Clavier vers le mode Montage, ou inversement.
+      </p>
+
+      <h3>Commandes et fonctions utiles</h3>
+      <ul class="guide-list">
+        <li><strong>Maj + clic gauche :</strong> sélection multiple.
+        Permet également de retirer des éléments d'une sélection.</li>
+
+        <li><strong>Clic droit :</strong> ouvre le menu contextuel
+        (Copier / Coller / Supprimer).</li>
+
+        <li><strong>+ / - :</strong> zoom avant et arrière sur la timeline.</li>
+
+        <li><strong>Grille magnétique :</strong> facilite le placement précis des sons.</li>
+
+        <li><strong>Sauvegarde du projet :</strong> conservez et retrouvez votre travail.</li>
+
+        <li><strong>Export audio :</strong> enregistrez votre création au format WAV ou MP3.</li>
       </ul>
 
       <span class="coming-soon">Téléchargement prochainement disponible</span>
@@ -203,3 +246,5 @@
 
 </body>
 </html>
+
+
