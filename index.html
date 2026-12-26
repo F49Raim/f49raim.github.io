@@ -116,20 +116,41 @@
       margin-bottom: 7px;
     }
 
-    .coming-soon {
+    .download-link {
       display: inline-block;
       margin-top: 25px;
       padding: 12px 24px;
-      border: 1px solid #59616e;
+      border: 1px solid #8794a7;
       border-radius: 7px;
-      color: #aeb8c7;
+      color: #e8edf5;
+      background: #252d3a;
       font-size: 14px;
+      text-decoration: none;
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .download-link:hover {
+      background: #354256;
+      border-color: #b7c5d8;
     }
 
     .note {
       margin-top: 12px;
       color: #777f8b;
       font-size: 12px;
+    }
+
+    .youtube-link {
+      display: inline-block;
+      margin-top: 18px;
+      color: #aeb8c7;
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    .youtube-link:hover {
+      color: #ffffff;
+      text-decoration: underline;
     }
 
     footer {
@@ -234,8 +255,23 @@
         <li><strong>Export audio :</strong> enregistrez votre création au format WAV ou MP3.</li>
       </ul>
 
-      <span class="coming-soon">Téléchargement prochainement disponible</span>
+      <a
+        class="download-link"
+        href="https://github.com/F49Raim/f49raim.github.io/releases/download/v0.2.1/49WAV.Setup.0.2.1.exe"
+      >
+        Télécharger 49WAV 0.2.1
+      </a>
+
       <div class="note">Windows 10 et Windows 11</div>
+
+      <a
+        class="youtube-link"
+        href="https://www.youtube.com/@F49Raim"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Découvrir mes créations sur YouTube
+      </a>
     </section>
 
   </main>
@@ -246,5 +282,3 @@
 
 </body>
 </html>
-
-
