@@ -3,12 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="F49Raim - 49WAV pour Windows et Reversi en ligne.">
+  <meta name="description" content="F49Raim - 49WAV et Reversi, créations et jeux pour Windows.">
   <title>F49Raim - Créations numériques</title>
   <link rel="icon" type="image/png" href="icon.png">
 
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
@@ -65,7 +67,6 @@
       margin: 0;
     }
 
-    /* Grille des deux créations sous le logo */
     .projects-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -179,7 +180,6 @@
       color: #b8c0ce;
     }
 
-    /* Documentation repliable */
     .software-doc {
       padding: 26px 30px;
       border: 1px solid #2b303a;
@@ -201,13 +201,19 @@
       margin: 22px 0 6px;
     }
 
-    .software-doc p, .guide-list {
+    .software-doc p,
+    .guide-list {
       color: #c1c5ce;
       margin: 6px 0 14px;
     }
 
-    .guide-list { padding-left: 22px; }
-    .guide-list li { margin-bottom: 6px; }
+    .guide-list {
+      padding-left: 22px;
+    }
+
+    .guide-list li {
+      margin-bottom: 6px;
+    }
 
     .note {
       margin-top: 10px;
@@ -240,16 +246,28 @@
     }
 
     @media (max-width: 780px) {
-      .projects-grid { grid-template-columns: 1fr; }
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media (max-width: 600px) {
-      header { padding-top: 30px; }
-      .tagline { letter-spacing: 2px; font-size: 11px; }
-      .card { padding: 20px; }
+      header {
+        padding-top: 30px;
+      }
+
+      .tagline {
+        letter-spacing: 2px;
+        font-size: 11px;
+      }
+
+      .card {
+        padding: 20px;
+      }
     }
   </style>
 </head>
+
 <body>
 
   <header>
@@ -276,7 +294,10 @@
           <strong>Montage</strong> sur timeline et <strong>Clavier</strong> en temps réel.
         </p>
         <div class="actions">
-          <a class="btn" href="https://github.com/F49Raim/f49raim.github.io/releases/download/v0.2.1/49WAV.Setup.0.2.1.exe">
+          <a
+            class="btn"
+            href="https://github.com/F49Raim/f49raim.github.io/releases/download/v0.2.1/49WAV.Setup.0.2.1.exe"
+          >
             Télécharger 0.2.1
           </a>
           <a class="btn btn-ghost" href="#guide-49wav">Guide</a>
@@ -287,18 +308,23 @@
       <article class="card">
         <div class="card-top">
           <h2>Reversi</h2>
-          <span class="badge badge-gold">Jeu Web</span>
+          <span class="badge badge-gold">Windows</span>
         </div>
-        <div class="version">Plateaux 8×8 et 10×10 • Édition Obsidienne &amp; Or</div>
+        <div class="version">Exécutable • Plateaux 8×8 et 10×10</div>
         <img class="card-shot" src="icon.png" alt="Icône du jeu Reversi">
         <p>
           Affrontez le CPU sur des plateaux 8×8 ou 10×10 avec dispositions
           croisée ou parallèle, plusieurs niveaux de difficulté et ambiance sonore.
         </p>
         <div class="actions">
-          <a class="btn btn-gold" href="./reversi/">Jouer à Reversi</a>
+          <a
+            class="btn btn-gold"
+            href="https://github.com/F49Raim/f49raim.github.io/releases/download/v1.0.0/Reversi.Setup.exe"
+          >
+            Télécharger Reversi
+          </a>
         </div>
-        <div class="note">Directement dans le navigateur</div>
+        <div class="note">Windows 10 et Windows 11 (.exe)</div>
       </article>
     </section>
 
@@ -344,7 +370,12 @@
     </details>
 
     <div class="youtube-wrap">
-      <a class="youtube-link" href="https://www.youtube.com/@F49Raim" target="_blank" rel="noopener noreferrer">
+      <a
+        class="youtube-link"
+        href="https://www.youtube.com/@F49Raim"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
         Découvrir mes créations sur YouTube
       </a>
     </div>
@@ -356,3 +387,4 @@
 
 </body>
 </html>
+```[cite: 4]
