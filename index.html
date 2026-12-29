@@ -1,16 +1,14 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="F49Raim - 49WAV, logiciel de création et de montage audio pour Windows.">
+  <meta name="description" content="F49Raim - 49WAV pour Windows et Reversi en ligne.">
   <title>F49Raim - Créations numériques</title>
+  <link rel="icon" type="image/png" href="icon.png">
 
   <style>
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -46,105 +44,185 @@
 
     main {
       width: 90%;
-      max-width: 900px;
-      margin: 55px auto;
+      max-width: 980px;
+      margin: 48px auto 60px;
     }
 
     .intro {
       text-align: center;
-      margin-bottom: 55px;
+      margin-bottom: 36px;
     }
 
     h1 {
       font-size: clamp(28px, 5vw, 42px);
-      margin-bottom: 12px;
+      margin: 0 0 10px;
       font-weight: 500;
     }
 
     .intro p {
       color: #a9aeb8;
       font-size: 17px;
+      margin: 0;
     }
 
-    .software {
-      padding: 35px;
+    /* Grille des deux créations sous le logo */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      padding: 26px;
       border: 1px solid #343943;
       border-radius: 14px;
       background: linear-gradient(145deg, #171b23, #101217);
       box-shadow: 0 15px 40px #0008;
     }
 
-    .software h2 {
-      font-size: 30px;
-      margin: 0 0 5px;
-      letter-spacing: 2px;
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+
+    .card h2 {
+      font-size: 26px;
+      margin: 0;
+      letter-spacing: 1.5px;
+    }
+
+    .badge {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid #485060;
+      color: #c8d1de;
+      background: #1d232e;
+      white-space: nowrap;
+    }
+
+    .badge-gold {
+      border-color: #9e7b36;
+      color: #e6c678;
+      background: #241d10;
     }
 
     .version {
       color: #8e98a8;
       font-size: 13px;
+      margin-bottom: 16px;
     }
 
-    .software-shot {
-      display: block;
+    .card-shot {
       width: 100%;
-      height: auto;
-      margin: 24px 0;
-      border: 1px solid #343943;
+      height: 190px;
+      object-fit: cover;
       border-radius: 9px;
-      box-shadow: 0 10px 28px #0008;
+      border: 1px solid #343943;
+      margin-bottom: 16px;
+      background: #0b0d12;
     }
 
-    .software h3 {
-      color: #e1e5ec;
-      font-size: 18px;
-      margin: 28px 0 8px;
-    }
-
-    .software p {
+    .card p {
       color: #c1c5ce;
-      margin: 12px 0;
+      margin: 0 0 20px;
+      font-size: 15px;
+      flex: 1;
     }
 
-    .guide-list {
-      color: #c1c5ce;
-      padding-left: 22px;
-      margin: 8px 0 20px;
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
     }
 
-    .guide-list li {
-      margin-bottom: 7px;
-    }
-
-    .download-link {
+    .btn {
       display: inline-block;
-      margin-top: 25px;
-      padding: 12px 24px;
-      border: 1px solid #8794a7;
+      padding: 11px 18px;
       border-radius: 7px;
-      color: #e8edf5;
-      background: #252d3a;
       font-size: 14px;
       text-decoration: none;
+      border: 1px solid #8794a7;
+      color: #e8edf5;
+      background: #252d3a;
       transition: background 0.2s, border-color 0.2s;
     }
 
-    .download-link:hover {
+    .btn:hover {
       background: #354256;
       border-color: #b7c5d8;
     }
 
+    .btn-gold {
+      border-color: #b68d3a;
+      color: #f6e3b0;
+      background: #2b2110;
+    }
+
+    .btn-gold:hover {
+      background: #3d2e15;
+      border-color: #dfb65d;
+    }
+
+    .btn-ghost {
+      border-color: #3a414e;
+      background: transparent;
+      color: #b8c0ce;
+    }
+
+    /* Documentation repliable */
+    .software-doc {
+      padding: 26px 30px;
+      border: 1px solid #2b303a;
+      border-radius: 14px;
+      background: #101319;
+    }
+
+    .software-doc summary {
+      cursor: pointer;
+      font-size: 18px;
+      font-weight: 600;
+      color: #e1e5ec;
+      list-style: none;
+    }
+
+    .software-doc h3 {
+      color: #e1e5ec;
+      font-size: 16px;
+      margin: 22px 0 6px;
+    }
+
+    .software-doc p, .guide-list {
+      color: #c1c5ce;
+      margin: 6px 0 14px;
+    }
+
+    .guide-list { padding-left: 22px; }
+    .guide-list li { margin-bottom: 6px; }
+
     .note {
-      margin-top: 12px;
+      margin-top: 10px;
       color: #777f8b;
       font-size: 12px;
     }
 
+    .youtube-wrap {
+      text-align: center;
+      margin-top: 34px;
+    }
+
     .youtube-link {
-      display: inline-block;
-      margin-top: 18px;
       color: #aeb8c7;
-      font-size: 13px;
+      font-size: 14px;
       text-decoration: none;
     }
 
@@ -161,119 +239,115 @@
       font-size: 13px;
     }
 
+    @media (max-width: 780px) {
+      .projects-grid { grid-template-columns: 1fr; }
+    }
+
     @media (max-width: 600px) {
-      header {
-        padding-top: 30px;
-      }
-
-      .tagline {
-        letter-spacing: 2px;
-        font-size: 11px;
-      }
-
-      .software {
-        padding: 24px;
-      }
+      header { padding-top: 30px; }
+      .tagline { letter-spacing: 2px; font-size: 11px; }
+      .card { padding: 20px; }
     }
   </style>
 </head>
-
 <body>
 
   <header>
     <img src="F49Raim.png" alt="F49Raim">
-    <div class="tagline">Créations • Logiciels • Univers numériques</div>
+    <div class="tagline">Créations • Logiciels • Jeux</div>
   </header>
 
   <main>
     <section class="intro">
       <h1>Bienvenue dans mon univers.</h1>
-      <p>
-        Des créations personnelles, des idées et des outils
-        imaginés pour le plaisir de créer.
-      </p>
+      <p>Des outils audio et des jeux imaginés pour le plaisir de créer.</p>
     </section>
 
-    <section class="software">
-      <h2>49WAV</h2>
-      <div class="version">Logiciel de création et de montage audio pour Windows</div>
+    <section class="projects-grid" aria-label="Projets">
+      <article class="card">
+        <div class="card-top">
+          <h2>49WAV</h2>
+          <span class="badge">Windows</span>
+        </div>
+        <div class="version">Version 0.2.1 • Création et montage audio</div>
+        <img class="card-shot" src="49WAV.png" alt="Capture d'écran du logiciel 49WAV">
+        <p>
+          Composez et assemblez vos sons via deux modes complémentaires :
+          <strong>Montage</strong> sur timeline et <strong>Clavier</strong> en temps réel.
+        </p>
+        <div class="actions">
+          <a class="btn" href="https://github.com/F49Raim/f49raim.github.io/releases/download/v0.2.1/49WAV.Setup.0.2.1.exe">
+            Télécharger 0.2.1
+          </a>
+          <a class="btn btn-ghost" href="#guide-49wav">Guide</a>
+        </div>
+        <div class="note">Windows 10 et Windows 11</div>
+      </article>
 
-      <img
-        class="software-shot"
-        src="49WAV.png"
-        alt="Capture d'écran du logiciel 49WAV"
-      >
+      <article class="card">
+        <div class="card-top">
+          <h2>Reversi</h2>
+          <span class="badge badge-gold">Jeu Web</span>
+        </div>
+        <div class="version">Plateaux 8×8 et 10×10 • Édition Obsidienne &amp; Or</div>
+        <img class="card-shot" src="icon.png" alt="Icône du jeu Reversi">
+        <p>
+          Affrontez le CPU sur des plateaux 8×8 ou 10×10 avec dispositions
+          croisée ou parallèle, plusieurs niveaux de difficulté et ambiance sonore.
+        </p>
+        <div class="actions">
+          <a class="btn btn-gold" href="./reversi/">Jouer à Reversi</a>
+        </div>
+        <div class="note">Directement dans le navigateur</div>
+      </article>
+    </section>
+
+    <details id="guide-49wav" class="software-doc" open>
+      <summary>Guide rapide — 49WAV</summary>
 
       <h3>Comment ça fonctionne ?</h3>
-
       <p>
         49WAV propose deux modes de création complémentaires :
         <strong>Montage</strong> et <strong>Clavier</strong>.
       </p>
 
       <h3>1. Préparer ses sons</h3>
-      <p>
-        Attribuez un son à chaque ligne (A à Z).
-        Chaque ligne possède son propre réglage de volume.
-      </p>
+      <p>Attribuez un son à chaque ligne (A à Z), avec son réglage de volume.</p>
 
       <h3>2. Créer en mode Montage</h3>
       <p>
-        Double-cliquez sur la timeline, sur la ligne souhaitée,
-        pour y placer le son correspondant.
-        Vous pouvez ensuite déplacer et organiser vos sons directement sur la grille.
+        Double-cliquez sur la timeline, sur la ligne souhaitée, pour placer le son,
+        puis déplacez-le sur la grille.
       </p>
 
       <h3>3. Créer en mode Clavier</h3>
       <p>
-        Appuyez sur <strong>REC</strong>, puis utilisez les touches
-        du clavier correspondant aux sons que vous souhaitez déclencher.
-        Votre séquence est enregistrée sous forme de partition.
+        Appuyez sur <strong>REC</strong> puis déclenchez vos touches pour enregistrer
+        une partition.
       </p>
 
       <h3>4. Passer d'un mode à l'autre</h3>
       <p>
-        Sélectionnez les éléments souhaités, puis utilisez
-        <strong>Copier / Coller</strong> pour transférer votre création
-        du mode Clavier vers le mode Montage, ou inversement.
+        Sélectionnez vos éléments et utilisez <strong>Copier / Coller</strong> entre
+        les deux modes.
       </p>
 
       <h3>Commandes et fonctions utiles</h3>
       <ul class="guide-list">
-        <li><strong>Maj + clic gauche :</strong> sélection multiple.
-        Permet également de retirer des éléments d'une sélection.</li>
-
-        <li><strong>Clic droit :</strong> ouvre le menu contextuel
-        (Copier / Coller / Supprimer).</li>
-
+        <li><strong>Maj + clic gauche :</strong> sélection multiple (et retrait).</li>
+        <li><strong>Clic droit :</strong> menu contextuel (Copier / Coller / Supprimer).</li>
         <li><strong>+ / - :</strong> zoom avant et arrière sur la timeline.</li>
-
-        <li><strong>Grille magnétique :</strong> facilite le placement précis des sons.</li>
-
-        <li><strong>Sauvegarde du projet :</strong> conservez et retrouvez votre travail.</li>
-
-        <li><strong>Export audio :</strong> enregistrez votre création au format WAV ou MP3.</li>
+        <li><strong>Grille magnétique :</strong> placement précis des sons.</li>
+        <li><strong>Sauvegarde du projet :</strong> conservez votre travail.</li>
+        <li><strong>Export audio :</strong> WAV ou MP3.</li>
       </ul>
+    </details>
 
-      <a
-        class="download-link"
-        href="https://github.com/F49Raim/f49raim.github.io/releases/download/v0.2.1/49WAV.Setup.0.2.1.exe"
-      >
-        Télécharger 49WAV 0.2.1
-      </a>
-
-      <div class="note">Windows 10 et Windows 11</div>
-
-      <a
-        class="youtube-link"
-        href="https://www.youtube.com/@F49Raim"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
+    <div class="youtube-wrap">
+      <a class="youtube-link" href="https://www.youtube.com/@F49Raim" target="_blank" rel="noopener noreferrer">
         Découvrir mes créations sur YouTube
       </a>
-    </section>
-
+    </div>
   </main>
 
   <footer>
